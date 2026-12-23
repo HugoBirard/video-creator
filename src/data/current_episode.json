@@ -1,0 +1,1302 @@
+{
+  "episodeId": "01-american-airlines-21m",
+  "brand": "HISTOIRES VRAIES",
+  "themeId": "claudeCream",
+  "audioFile": "",
+  "durationSec": 58.77,
+  "captionPosition": "top",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "start": 0.0,
+      "end": 8.48,
+      "mood": "shocked",
+      "headline": "L'erreur la plus chère de l'aviation",
+      "visual": {
+        "type": "boarding_pass",
+        "props": {
+          "airline": "AMERICAN AIRLINES",
+          "year": "1987",
+          "title": "AAirpass À VIE",
+          "subtitle": "Vols illimités en 1re Classe • Monde entier",
+          "price": "250 000 $",
+          "holder": "S. ROTHSTEIN"
+        }
+      }
+    },
+    {
+      "id": "scene_02",
+      "start": 8.48,
+      "end": 17.14,
+      "mood": "happy",
+      "headline": "Le bonus qui change tout",
+      "visual": {
+        "type": "boarding_pass",
+        "props": {
+          "airline": "OPTION VIP +1",
+          "year": "1989",
+          "title": "PASS ACCOMPAGNANT",
+          "subtitle": "Un 2e siège 1re Classe illimité à vie",
+          "price": "+150 000 $",
+          "holder": "INVITÉ AU CHOIX"
+        }
+      }
+    },
+    {
+      "id": "scene_03",
+      "start": 17.14,
+      "end": 25.68,
+      "mood": "celebrate",
+      "headline": "Sa vie devient un aéroport",
+      "visual": {
+        "type": "flight_map",
+        "props": {}
+      }
+    },
+    {
+      "id": "scene_04",
+      "start": 25.68,
+      "end": 33.23,
+      "mood": "shocked",
+      "headline": "Un rythme complètement fou",
+      "visual": {
+        "type": "counter",
+        "props": {
+          "badge": "EN 21 ANS",
+          "target": 10000,
+          "prefix": "+",
+          "suffix": " VOLS",
+          "label": "soit environ 4 vols par semaine en 1re classe"
+        }
+      }
+    },
+    {
+      "id": "scene_05",
+      "start": 33.23,
+      "end": 40.0,
+      "mood": "shocked",
+      "headline": "L'addition finale pour la compagnie",
+      "visual": {
+        "type": "bar_compare",
+        "props": {
+          "title": "CE QU'IL A PAYÉ VS CE QU'IL A COÛTÉ",
+          "leftVal": "250 000 $",
+          "leftLabel": "Prix du pass",
+          "rightVal": "21 000 000 $",
+          "rightLabel": "Coût réel estimé",
+          "multiplier": "×84 PLUS CHER"
+        }
+      }
+    },
+    {
+      "id": "scene_06",
+      "start": 40.0,
+      "end": 49.88,
+      "mood": "thinking",
+      "headline": "Fin de partie à l'embarquement",
+      "visual": {
+        "type": "notifications",
+        "props": {
+          "items": [
+            {
+              "icon": "✈️",
+              "title": "Aéroport Chicago O'Hare",
+              "body": "Décembre 2008 — Embarquement bloqué",
+              "tag": "2008"
+            },
+            {
+              "icon": "🛑",
+              "title": "AAirpass RÉVOQUÉ",
+              "body": "Lettre officielle remise à la porte d'embarquement",
+              "tag": "FIN"
+            },
+            {
+              "icon": "🧳",
+              "title": "Motif officiel",
+              "body": "Sièges réservés au nom fictif « Bag Rothstein »",
+              "tag": "FRAUDE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene_07",
+      "start": 49.88,
+      "end": 58.77,
+      "mood": "celebrate",
+      "headline": "À toi de trancher !",
+      "visual": {
+        "type": "verdict",
+        "props": {
+          "opt1": "GÉNIE",
+          "desc1": "Il a juste respecté un contrat mal écrit",
+          "opt2": "ABUS TOTAL",
+          "desc2": "La compagnie avait raison d'annuler"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "text": "En",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "mille",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "neuf",
+      "start": 0.48,
+      "end": 0.58
+    },
+    {
+      "text": "cent",
+      "start": 0.58,
+      "end": 0.72
+    },
+    {
+      "text": "quatre",
+      "start": 0.72,
+      "end": 0.9
+    },
+    {
+      "text": "-vingt",
+      "start": 0.9,
+      "end": 1.2
+    },
+    {
+      "text": "-sept,",
+      "start": 1.2,
+      "end": 1.46
+    },
+    {
+      "text": "American",
+      "start": 1.54,
+      "end": 1.84
+    },
+    {
+      "text": "Airlines",
+      "start": 1.84,
+      "end": 2.38
+    },
+    {
+      "text": "a",
+      "start": 2.38,
+      "end": 2.7
+    },
+    {
+      "text": "commis",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "text": "une",
+      "start": 2.92,
+      "end": 3.06
+    },
+    {
+      "text": "erreur",
+      "start": 3.06,
+      "end": 3.32
+    },
+    {
+      "text": "monumentale",
+      "start": 3.32,
+      "end": 3.92
+    },
+    {
+      "text": "!",
+      "start": 3.92,
+      "end": 3.98
+    },
+    {
+      "text": "Ils",
+      "start": 4.0,
+      "end": 4.06
+    },
+    {
+      "text": "ont",
+      "start": 4.04,
+      "end": 4.18
+    },
+    {
+      "text": "vendu",
+      "start": 4.18,
+      "end": 4.48
+    },
+    {
+      "text": "un",
+      "start": 4.48,
+      "end": 4.66
+    },
+    {
+      "text": "pass",
+      "start": 4.66,
+      "end": 4.88
+    },
+    {
+      "text": "avion",
+      "start": 4.88,
+      "end": 5.28
+    },
+    {
+      "text": "illimité",
+      "start": 5.28,
+      "end": 5.74
+    },
+    {
+      "text": "à",
+      "start": 5.74,
+      "end": 5.9
+    },
+    {
+      "text": "vie",
+      "start": 5.9,
+      "end": 6.0
+    },
+    {
+      "text": "en",
+      "start": 6.0,
+      "end": 6.2
+    },
+    {
+      "text": "première",
+      "start": 6.2,
+      "end": 6.48
+    },
+    {
+      "text": "classe",
+      "start": 6.48,
+      "end": 6.86
+    },
+    {
+      "text": "pour",
+      "start": 6.86,
+      "end": 7.28
+    },
+    {
+      "text": "deux",
+      "start": 7.28,
+      "end": 7.5
+    },
+    {
+      "text": "cent",
+      "start": 7.5,
+      "end": 7.68
+    },
+    {
+      "text": "cinquante",
+      "start": 7.68,
+      "end": 8.04
+    },
+    {
+      "text": "mille",
+      "start": 8.04,
+      "end": 8.24
+    },
+    {
+      "text": "dollars.",
+      "start": 8.24,
+      "end": 8.38
+    },
+    {
+      "text": "Un",
+      "start": 8.48,
+      "end": 8.56
+    },
+    {
+      "text": "banquier",
+      "start": 8.56,
+      "end": 8.84
+    },
+    {
+      "text": "de",
+      "start": 8.84,
+      "end": 8.92
+    },
+    {
+      "text": "Chicago,",
+      "start": 8.92,
+      "end": 9.28
+    },
+    {
+      "text": "Steven",
+      "start": 9.6,
+      "end": 9.86
+    },
+    {
+      "text": "Rothstein,",
+      "start": 9.86,
+      "end": 10.46
+    },
+    {
+      "text": "achète",
+      "start": 10.84,
+      "end": 11.12
+    },
+    {
+      "text": "le",
+      "start": 11.12,
+      "end": 11.22
+    },
+    {
+      "text": "pass",
+      "start": 11.22,
+      "end": 11.42
+    },
+    {
+      "text": "aussitôt.",
+      "start": 11.42,
+      "end": 11.74
+    },
+    {
+      "text": "Deux",
+      "start": 11.82,
+      "end": 12.0
+    },
+    {
+      "text": "ans",
+      "start": 12.0,
+      "end": 12.12
+    },
+    {
+      "text": "plus",
+      "start": 12.12,
+      "end": 12.22
+    },
+    {
+      "text": "tard,",
+      "start": 12.22,
+      "end": 12.5
+    },
+    {
+      "text": "il",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "text": "rajoute",
+      "start": 13.04,
+      "end": 13.42
+    },
+    {
+      "text": "même",
+      "start": 13.42,
+      "end": 13.58
+    },
+    {
+      "text": "cent",
+      "start": 13.58,
+      "end": 13.84
+    },
+    {
+      "text": "cinquante",
+      "start": 13.84,
+      "end": 14.22
+    },
+    {
+      "text": "mille",
+      "start": 14.22,
+      "end": 14.42
+    },
+    {
+      "text": "dollars",
+      "start": 14.42,
+      "end": 14.66
+    },
+    {
+      "text": "pour",
+      "start": 14.66,
+      "end": 14.98
+    },
+    {
+      "text": "avoir",
+      "start": 14.98,
+      "end": 15.14
+    },
+    {
+      "text": "un",
+      "start": 15.14,
+      "end": 15.36
+    },
+    {
+      "text": "deuxième",
+      "start": 15.36,
+      "end": 15.62
+    },
+    {
+      "text": "siège",
+      "start": 15.62,
+      "end": 15.98
+    },
+    {
+      "text": "illimité",
+      "start": 15.98,
+      "end": 16.4
+    },
+    {
+      "text": "pour",
+      "start": 16.4,
+      "end": 16.6
+    },
+    {
+      "text": "qui",
+      "start": 16.6,
+      "end": 16.78
+    },
+    {
+      "text": "il",
+      "start": 16.78,
+      "end": 16.88
+    },
+    {
+      "text": "veut",
+      "start": 16.88,
+      "end": 16.98
+    },
+    {
+      "text": "!",
+      "start": 16.98,
+      "end": 17.04
+    },
+    {
+      "text": "À",
+      "start": 17.14,
+      "end": 17.2
+    },
+    {
+      "text": "partir",
+      "start": 17.2,
+      "end": 17.36
+    },
+    {
+      "text": "de",
+      "start": 17.36,
+      "end": 17.56
+    },
+    {
+      "text": "là,",
+      "start": 17.56,
+      "end": 17.72
+    },
+    {
+      "text": "il",
+      "start": 18.16,
+      "end": 18.3
+    },
+    {
+      "text": "prend",
+      "start": 18.3,
+      "end": 18.5
+    },
+    {
+      "text": "l",
+      "start": 18.5,
+      "end": 18.62
+    },
+    {
+      "text": "'avion",
+      "start": 18.62,
+      "end": 18.88
+    },
+    {
+      "text": "comme",
+      "start": 18.88,
+      "end": 19.1
+    },
+    {
+      "text": "d",
+      "start": 19.1,
+      "end": 19.28
+    },
+    {
+      "text": "'autres",
+      "start": 19.28,
+      "end": 19.44
+    },
+    {
+      "text": "prennent",
+      "start": 19.44,
+      "end": 19.86
+    },
+    {
+      "text": "le",
+      "start": 19.86,
+      "end": 19.92
+    },
+    {
+      "text": "métro",
+      "start": 19.92,
+      "end": 20.26
+    },
+    {
+      "text": "!",
+      "start": 20.26,
+      "end": 20.32
+    },
+    {
+      "text": "Il",
+      "start": 20.34,
+      "end": 20.4
+    },
+    {
+      "text": "vole",
+      "start": 20.4,
+      "end": 20.54
+    },
+    {
+      "text": "jusqu",
+      "start": 20.54,
+      "end": 20.72
+    },
+    {
+      "text": "'à",
+      "start": 20.72,
+      "end": 20.9
+    },
+    {
+      "text": "Londres",
+      "start": 20.9,
+      "end": 21.2
+    },
+    {
+      "text": "juste",
+      "start": 21.2,
+      "end": 21.36
+    },
+    {
+      "text": "pour",
+      "start": 21.36,
+      "end": 21.56
+    },
+    {
+      "text": "déjeuner,",
+      "start": 21.56,
+      "end": 22.04
+    },
+    {
+      "text": "repart",
+      "start": 22.32,
+      "end": 22.62
+    },
+    {
+      "text": "à",
+      "start": 22.62,
+      "end": 22.72
+    },
+    {
+      "text": "Paris",
+      "start": 22.72,
+      "end": 22.9
+    },
+    {
+      "text": "le",
+      "start": 22.9,
+      "end": 23.04
+    },
+    {
+      "text": "lendemain,",
+      "start": 23.04,
+      "end": 23.44
+    },
+    {
+      "text": "et",
+      "start": 23.86,
+      "end": 23.92
+    },
+    {
+      "text": "invite",
+      "start": 23.88,
+      "end": 24.08
+    },
+    {
+      "text": "même",
+      "start": 24.08,
+      "end": 24.34
+    },
+    {
+      "text": "des",
+      "start": 24.34,
+      "end": 24.52
+    },
+    {
+      "text": "inconnus",
+      "start": 24.52,
+      "end": 24.92
+    },
+    {
+      "text": "à",
+      "start": 24.92,
+      "end": 25.02
+    },
+    {
+      "text": "l",
+      "start": 25.02,
+      "end": 25.08
+    },
+    {
+      "text": "'aéroport.",
+      "start": 25.06,
+      "end": 25.58
+    },
+    {
+      "text": "En",
+      "start": 25.68,
+      "end": 25.78
+    },
+    {
+      "text": "vingt",
+      "start": 25.78,
+      "end": 26.14
+    },
+    {
+      "text": "et",
+      "start": 26.14,
+      "end": 26.3
+    },
+    {
+      "text": "un",
+      "start": 26.3,
+      "end": 26.46
+    },
+    {
+      "text": "ans,",
+      "start": 26.46,
+      "end": 26.62
+    },
+    {
+      "text": "il",
+      "start": 26.92,
+      "end": 27.04
+    },
+    {
+      "text": "cumule",
+      "start": 27.04,
+      "end": 27.46
+    },
+    {
+      "text": "plus",
+      "start": 27.46,
+      "end": 27.64
+    },
+    {
+      "text": "de",
+      "start": 27.64,
+      "end": 27.8
+    },
+    {
+      "text": "dix",
+      "start": 27.8,
+      "end": 28.06
+    },
+    {
+      "text": "mille",
+      "start": 28.06,
+      "end": 28.26
+    },
+    {
+      "text": "vols",
+      "start": 28.26,
+      "end": 28.54
+    },
+    {
+      "text": "en",
+      "start": 28.54,
+      "end": 28.6
+    },
+    {
+      "text": "première",
+      "start": 28.54,
+      "end": 28.76
+    },
+    {
+      "text": "classe",
+      "start": 28.76,
+      "end": 29.1
+    },
+    {
+      "text": "et",
+      "start": 29.1,
+      "end": 29.38
+    },
+    {
+      "text": "trente",
+      "start": 29.38,
+      "end": 29.72
+    },
+    {
+      "text": "millions",
+      "start": 29.72,
+      "end": 30.02
+    },
+    {
+      "text": "de",
+      "start": 30.02,
+      "end": 30.24
+    },
+    {
+      "text": "miles",
+      "start": 30.24,
+      "end": 30.48
+    },
+    {
+      "text": "gratuits",
+      "start": 30.48,
+      "end": 30.9
+    },
+    {
+      "text": "!",
+      "start": 30.9,
+      "end": 30.96
+    },
+    {
+      "text": "Soit",
+      "start": 30.99,
+      "end": 31.19
+    },
+    {
+      "text": "en",
+      "start": 31.19,
+      "end": 31.29
+    },
+    {
+      "text": "moyenne",
+      "start": 31.29,
+      "end": 31.73
+    },
+    {
+      "text": "quatre",
+      "start": 31.73,
+      "end": 32.05
+    },
+    {
+      "text": "vols",
+      "start": 32.05,
+      "end": 32.71
+    },
+    {
+      "text": "chaque",
+      "start": 32.71,
+      "end": 32.81
+    },
+    {
+      "text": "semaine.",
+      "start": 32.81,
+      "end": 33.13
+    },
+    {
+      "text": "Quand",
+      "start": 33.23,
+      "end": 33.29
+    },
+    {
+      "text": "la",
+      "start": 33.23,
+      "end": 33.35
+    },
+    {
+      "text": "compagnie",
+      "start": 33.35,
+      "end": 33.77
+    },
+    {
+      "text": "fait",
+      "start": 33.77,
+      "end": 33.93
+    },
+    {
+      "text": "enfin",
+      "start": 33.93,
+      "end": 34.13
+    },
+    {
+      "text": "les",
+      "start": 34.13,
+      "end": 34.33
+    },
+    {
+      "text": "comptes,",
+      "start": 34.33,
+      "end": 34.83
+    },
+    {
+      "text": "c",
+      "start": 34.89,
+      "end": 34.95
+    },
+    {
+      "text": "'est",
+      "start": 34.95,
+      "end": 35.01
+    },
+    {
+      "text": "la",
+      "start": 34.99,
+      "end": 35.09
+    },
+    {
+      "text": "panique",
+      "start": 35.09,
+      "end": 35.37
+    },
+    {
+      "text": "totale",
+      "start": 35.37,
+      "end": 35.55
+    },
+    {
+      "text": "!",
+      "start": 35.55,
+      "end": 35.61
+    },
+    {
+      "text": "Ce",
+      "start": 35.64,
+      "end": 35.74
+    },
+    {
+      "text": "seul",
+      "start": 35.74,
+      "end": 35.96
+    },
+    {
+      "text": "client",
+      "start": 35.96,
+      "end": 36.26
+    },
+    {
+      "text": "leur",
+      "start": 36.26,
+      "end": 36.6
+    },
+    {
+      "text": "a",
+      "start": 36.6,
+      "end": 36.72
+    },
+    {
+      "text": "coûté",
+      "start": 36.72,
+      "end": 37.0
+    },
+    {
+      "text": "vingt",
+      "start": 37.0,
+      "end": 37.42
+    },
+    {
+      "text": "et",
+      "start": 37.42,
+      "end": 37.66
+    },
+    {
+      "text": "un",
+      "start": 37.66,
+      "end": 37.8
+    },
+    {
+      "text": "million",
+      "start": 37.8,
+      "end": 38.14
+    },
+    {
+      "text": "de",
+      "start": 38.14,
+      "end": 38.32
+    },
+    {
+      "text": "dollars",
+      "start": 38.32,
+      "end": 38.62
+    },
+    {
+      "text": "en",
+      "start": 38.62,
+      "end": 38.94
+    },
+    {
+      "text": "billets",
+      "start": 38.94,
+      "end": 39.32
+    },
+    {
+      "text": "et",
+      "start": 39.32,
+      "end": 39.46
+    },
+    {
+      "text": "avantages.",
+      "start": 39.46,
+      "end": 39.9
+    },
+    {
+      "text": "En",
+      "start": 40.0,
+      "end": 40.06
+    },
+    {
+      "text": "décembre",
+      "start": 40.0,
+      "end": 40.48
+    },
+    {
+      "text": "2008,",
+      "start": 40.48,
+      "end": 41.14
+    },
+    {
+      "text": "à",
+      "start": 41.56,
+      "end": 41.62
+    },
+    {
+      "text": "l",
+      "start": 41.62,
+      "end": 41.7
+    },
+    {
+      "text": "'aéroport",
+      "start": 41.7,
+      "end": 42.14
+    },
+    {
+      "text": "de",
+      "start": 42.14,
+      "end": 42.2
+    },
+    {
+      "text": "Chicago,",
+      "start": 42.2,
+      "end": 42.58
+    },
+    {
+      "text": "on",
+      "start": 43.14,
+      "end": 43.22
+    },
+    {
+      "text": "lui",
+      "start": 43.22,
+      "end": 43.34
+    },
+    {
+      "text": "remet",
+      "start": 43.34,
+      "end": 43.6
+    },
+    {
+      "text": "une",
+      "start": 43.6,
+      "end": 43.7
+    },
+    {
+      "text": "lettre",
+      "start": 43.7,
+      "end": 43.98
+    },
+    {
+      "text": "en",
+      "start": 43.98,
+      "end": 44.06
+    },
+    {
+      "text": "main",
+      "start": 44.06,
+      "end": 44.16
+    },
+    {
+      "text": "propre,",
+      "start": 44.16,
+      "end": 44.42
+    },
+    {
+      "text": "son",
+      "start": 44.74,
+      "end": 44.88
+    },
+    {
+      "text": "pass",
+      "start": 44.88,
+      "end": 45.06
+    },
+    {
+      "text": "à",
+      "start": 45.06,
+      "end": 45.26
+    },
+    {
+      "text": "vie",
+      "start": 45.26,
+      "end": 45.38
+    },
+    {
+      "text": "est",
+      "start": 45.38,
+      "end": 45.52
+    },
+    {
+      "text": "annulé",
+      "start": 45.52,
+      "end": 45.88
+    },
+    {
+      "text": "pour",
+      "start": 45.88,
+      "end": 46.02
+    },
+    {
+      "text": "fraude",
+      "start": 46.02,
+      "end": 46.28
+    },
+    {
+      "text": "!",
+      "start": 46.28,
+      "end": 46.34
+    },
+    {
+      "text": "Pour",
+      "start": 46.36,
+      "end": 46.42
+    },
+    {
+      "text": "le",
+      "start": 46.36,
+      "end": 46.44
+    },
+    {
+      "text": "motif,",
+      "start": 46.44,
+      "end": 46.74
+    },
+    {
+      "text": "il",
+      "start": 47.16,
+      "end": 47.22
+    },
+    {
+      "text": "réservait",
+      "start": 47.2,
+      "end": 47.68
+    },
+    {
+      "text": "parfois",
+      "start": 47.68,
+      "end": 47.96
+    },
+    {
+      "text": "le",
+      "start": 47.96,
+      "end": 48.36
+    },
+    {
+      "text": "siège",
+      "start": 48.36,
+      "end": 48.68
+    },
+    {
+      "text": "voisin",
+      "start": 48.68,
+      "end": 49.06
+    },
+    {
+      "text": "au",
+      "start": 49.06,
+      "end": 49.22
+    },
+    {
+      "text": "nom",
+      "start": 49.22,
+      "end": 49.36
+    },
+    {
+      "text": "de",
+      "start": 49.36,
+      "end": 49.48
+    },
+    {
+      "text": "son",
+      "start": 49.48,
+      "end": 49.62
+    },
+    {
+      "text": "sac.",
+      "start": 49.62,
+      "end": 49.78
+    },
+    {
+      "text": "Dites",
+      "start": 49.88,
+      "end": 50.04
+    },
+    {
+      "text": "-moi",
+      "start": 50.04,
+      "end": 50.12
+    },
+    {
+      "text": "en",
+      "start": 50.12,
+      "end": 50.22
+    },
+    {
+      "text": "commentaire,",
+      "start": 50.22,
+      "end": 50.78
+    },
+    {
+      "text": "note",
+      "start": 51.2,
+      "end": 51.34
+    },
+    {
+      "text": "un",
+      "start": 51.34,
+      "end": 51.56
+    },
+    {
+      "text": "si",
+      "start": 51.56,
+      "end": 51.74
+    },
+    {
+      "text": "Steven",
+      "start": 51.74,
+      "end": 52.02
+    },
+    {
+      "text": "est",
+      "start": 52.02,
+      "end": 52.22
+    },
+    {
+      "text": "un",
+      "start": 52.22,
+      "end": 52.38
+    },
+    {
+      "text": "génie",
+      "start": 52.38,
+      "end": 52.7
+    },
+    {
+      "text": "qui",
+      "start": 52.7,
+      "end": 52.84
+    },
+    {
+      "text": "a",
+      "start": 52.84,
+      "end": 52.92
+    },
+    {
+      "text": "juste",
+      "start": 52.92,
+      "end": 53.06
+    },
+    {
+      "text": "profité",
+      "start": 53.06,
+      "end": 53.52
+    },
+    {
+      "text": "du",
+      "start": 53.52,
+      "end": 53.62
+    },
+    {
+      "text": "contrat,",
+      "start": 53.62,
+      "end": 53.94
+    },
+    {
+      "text": "ou",
+      "start": 54.4,
+      "end": 54.5
+    },
+    {
+      "text": "deux",
+      "start": 54.5,
+      "end": 54.68
+    },
+    {
+      "text": "si",
+      "start": 54.68,
+      "end": 54.84
+    },
+    {
+      "text": "American",
+      "start": 54.84,
+      "end": 55.3
+    },
+    {
+      "text": "Airlines",
+      "start": 55.3,
+      "end": 55.84
+    },
+    {
+      "text": "avait",
+      "start": 55.84,
+      "end": 56.3
+    },
+    {
+      "text": "raison",
+      "start": 56.3,
+      "end": 56.58
+    },
+    {
+      "text": "d",
+      "start": 56.58,
+      "end": 56.68
+    },
+    {
+      "text": "'annuler",
+      "start": 56.68,
+      "end": 56.86
+    },
+    {
+      "text": "!",
+      "start": 56.86,
+      "end": 56.92
+    },
+    {
+      "text": "Abonne",
+      "start": 56.99,
+      "end": 57.23
+    },
+    {
+      "text": "-toi",
+      "start": 57.23,
+      "end": 57.47
+    },
+    {
+      "text": "pour",
+      "start": 57.47,
+      "end": 57.81
+    },
+    {
+      "text": "la",
+      "start": 57.81,
+      "end": 57.93
+    },
+    {
+      "text": "prochaine",
+      "start": 57.93,
+      "end": 58.13
+    },
+    {
+      "text": "histoire",
+      "start": 58.13,
+      "end": 58.45
+    },
+    {
+      "text": "vraie.",
+      "start": 58.45,
+      "end": 58.67
+    }
+  ]
+}

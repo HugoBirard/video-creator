@@ -1,0 +1,116 @@
+{
+  "episodeId": "01-american-airlines-21m",
+  "brand": "HISTOIRES VRAIES",
+  "themeId": "claudeCream",
+  "captionPosition": "top",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "mood": "shocked",
+      "headline": "L'erreur la plus chère de l'aviation",
+      "visual": {
+        "type": "boarding_pass",
+        "props": {
+          "airline": "AMERICAN AIRLINES",
+          "year": "1987",
+          "title": "AAirpass À VIE",
+          "subtitle": "Vols illimités en 1re Classe • Monde entier",
+          "price": "250 000 $",
+          "holder": "S. ROTHSTEIN"
+        }
+      },
+      "text": "En mille neuf cent quatre-vingt-sept, American Airlines a commis une erreur monumentale ! Ils ont vendu un pass avion illimité à vie en première classe pour deux cent cinquante mille dollars."
+    },
+    {
+      "id": "scene_02",
+      "mood": "happy",
+      "headline": "Le bonus qui change tout",
+      "visual": {
+        "type": "boarding_pass",
+        "props": {
+          "airline": "OPTION VIP +1",
+          "year": "1989",
+          "title": "PASS ACCOMPAGNANT",
+          "subtitle": "Un 2e siège 1re Classe illimité à vie",
+          "price": "+150 000 $",
+          "holder": "INVITÉ AU CHOIX"
+        }
+      },
+      "text": "Un banquier de Chicago, Steven Rothstein, achète le pass aussitôt. Deux ans plus tard, il rajoute même cent cinquante mille dollars pour avoir un deuxième siège illimité pour qui il veut !"
+    },
+    {
+      "id": "scene_03",
+      "mood": "celebrate",
+      "headline": "Sa vie devient un aéroport",
+      "visual": {
+        "type": "flight_map",
+        "props": {}
+      },
+      "text": "À partir de là, il prend l'avion comme d'autres prennent le métro ! Il vole jusqu'à Londres juste pour déjeuner, repart à Paris le lendemain, et invite même des inconnus à l'aéroport."
+    },
+    {
+      "id": "scene_04",
+      "mood": "shocked",
+      "headline": "Un rythme complètement fou",
+      "visual": {
+        "type": "counter",
+        "props": {
+          "badge": "EN 21 ANS",
+          "target": 10000,
+          "prefix": "+",
+          "suffix": " VOLS",
+          "label": "soit environ 4 vols par semaine en 1re classe"
+        }
+      },
+      "text": "En vingt et un ans, il cumule plus de dix mille vols en première classe et trente millions de miles gratuits ! Soit en moyenne quatre vols chaque semaine."
+    },
+    {
+      "id": "scene_05",
+      "mood": "shocked",
+      "headline": "L'addition finale pour la compagnie",
+      "visual": {
+        "type": "bar_compare",
+        "props": {
+          "title": "CE QU'IL A PAYÉ VS CE QU'IL A COÛTÉ",
+          "leftVal": "250 000 $",
+          "leftLabel": "Prix du pass",
+          "rightVal": "21 000 000 $",
+          "rightLabel": "Coût réel estimé",
+          "multiplier": "×84 PLUS CHER"
+        }
+      },
+      "text": "Quand la compagnie fait enfin les comptes, c'est la panique totale ! Ce seul client leur a coûté vingt et un millions de dollars en billets et avantages."
+    },
+    {
+      "id": "scene_06",
+      "mood": "thinking",
+      "headline": "Fin de partie à l'embarquement",
+      "visual": {
+        "type": "notifications",
+        "props": {
+          "items": [
+            { "icon": "✈️", "title": "Aéroport Chicago O'Hare", "body": "Décembre 2008 — Embarquement bloqué", "tag": "2008" },
+            { "icon": "🛑", "title": "AAirpass RÉVOQUÉ", "body": "Lettre officielle remise à la porte d'embarquement", "tag": "FIN" },
+            { "icon": "🧳", "title": "Motif officiel", "body": "Sièges réservés au nom fictif « Bag Rothstein »", "tag": "FRAUDE" }
+          ]
+        }
+      },
+      "text": "En décembre deux mille huit, à l'aéroport de Chicago, on lui remet une lettre en main propre : son pass à vie est annulé pour fraude ! Motif : il réservait parfois le siège voisin au nom de son sac."
+    },
+    {
+      "id": "scene_07",
+      "mood": "celebrate",
+      "headline": "À toi de trancher !",
+      "visual": {
+        "type": "verdict",
+        "props": {
+          "opt1": "GÉNIE",
+          "desc1": "Il a juste respecté un contrat mal écrit",
+          "opt2": "ABUS TOTAL",
+          "desc2": "La compagnie avait raison d'annuler"
+        }
+      },
+      "text": "Dis-moi en commentaire : note un si Steven est un génie qui a juste profité du contrat, ou deux si American Airlines avait raison d'annuler ! Abonne-toi pour la prochaine histoire vraie."
+    }
+  ]
+}

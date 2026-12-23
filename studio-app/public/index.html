@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viral Studio Hub — 100 % Gratuit (60 FPS + RTX 5060)</title>
+  <style>
+    :root {
+      --bg: #0e0e11;
+      --panel: #17171c;
+      --panel-2: #1f1f26;
+      --border: #2c2c36;
+      --text: #f5f3ef;
+      --muted: #9c9891;
+      --accent: #d97757;
+      --accent-2: #10b981;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 28px;
+      background: rgba(23, 23, 28, 0.92);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+    }
+    .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; }
+    .logo-dot { width: 14px; height: 14px; border-radius: 4px; background: var(--accent); box-shadow: 0 0 16px var(--accent); }
+    .tabs { display: flex; gap: 8px; }
+    .tab-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid transparent;
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.15s;
+    }
+    .tab-btn.active { background: var(--panel-2); color: var(--text); border-color: var(--border); }
+    .tab-btn:hover { color: var(--text); }
+    .badge-free {
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 6px 12px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    main { max-width: 1320px; margin: 0 auto; padding: 26px; }
+    .section-title { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 800; margin: 0 0 14px; }
+    .styles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 26px; }
+    .style-card {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .style-card:hover { transform: translateY(-2px); border-color: #4b4b5c; }
+    .style-card.selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 12px 28px rgba(217,119,87,0.18); }
+    .style-swatch { height: 8px; border-radius: 99px; margin-bottom: 4px; }
+    .style-name { font-weight: 800; font-size: 16px; }
+    .style-tag { font-size: 11px; font-weight: 700; color: var(--accent); }
+    .style-desc { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+
+    .workspace { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 22px; align-items: start; }
+    @media (max-width: 980px) { .workspace { grid-template-columns: 1fr; } }
+
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 20px; }
+    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }
+    label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%;
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 13.5px;
+    }
+    textarea { resize: vertical; min-height: 68px; }
+    .scene-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .scene-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .scene-num { font-weight: 800; font-size: 13px; color: var(--accent); }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--accent); color: #fff; font-size: 15px; padding: 13px 22px; width: 100%; justify-content: center; }
+    .btn-secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+    .btn-green { background: var(--accent-2); color: #052016; }
+    .btn-danger { background: rgba(239,68,68,0.16); color: #f87171; padding: 6px 10px; font-size: 12px; }
+
+    .progress-wrap { background: var(--panel-2); border-radius: 99px; height: 12px; overflow: hidden; margin: 14px 0 8px; border: 1px solid var(--border); }
+    .progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #f59e0b); transition: width 0.25s; }
+    .log-box {
+      background: #09090c;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      height: 190px;
+      overflow-y: auto;
+      font-family: Consolas, monospace;
+      font-size: 11.5px;
+      color: #a7f3d0;
+      line-height: 1.5;
+    }
+    video.player { width: 100%; max-height: 540px; border-radius: 16px; background: #000; border: 1px solid var(--border); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+    .vid-card { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+    .prompt-card { background: var(--panel-2); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+    .hidden { display: none !important; }
+    .toggle-row { display: flex; align-items: center; gap: 10px; margin-top: 22px; }
+    .toggle-row input { width: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="logo-dot"></div>
+      <span>Viral Studio Hub</span>
+    </div>
+    <nav class="tabs">
+      <button class="tab-btn active" onclick="switchTab('create')">✨ Créer une vidéo</button>
+      <button class="tab-btn" onclick="switchTab('gallery')">🎬 Mes vidéos (<span id="vidCount">0</span>)</button>
+      <button class="tab-btn" onclick="switchTab('tools')">🛠️ Voix IA & Outils Locaux</button>
+    </nav>
+    <div class="badge-free">100 % GRATUIT • RTX 5060 • 60 FPS</div>
+  </header>
+
+  <main>
+    <!-- TAB 1: CREATE -->
+    <section id="tab-create">
+      <p class="section-title">1. Choisis ton style viral (clique pour charger un modèle prêt à modifier)</p>
+      <div class="styles-grid" id="stylesGrid"></div>
+
+      <div class="workspace">
+        <!-- LEFT: EDITOR -->
+        <div class="panel">
+          <p class="section-title">2. Personnalise ta vidéo & tes scènes</p>
+          <div class="row">
+            <div>
+              <label>Nom de ta chaîne / marque</label>
+              <input id="epBrand" value="HISTOIRES VRAIES" />
+            </div>
+            <div>
+              <label>Nom du fichier (ID épisode)</label>
+              <input id="epId" value="mon-episode-01" />
+            </div>
+            <div>
+              <label>Palette de couleurs</label>
+              <select id="epTheme">
+                <option value="claudeCream">Claude Crème (Beige & Terracotta)</option>
+                <option value="claudeDark">Claude Dark (Noir & Orange)</option>
+                <option value="nateEmerald">NateAssets Émeraude 3D Glass</option>
+                <option value="nateMidnight">NateAssets Bleu Nuit 3D Glass</option>
+                <option value="cityDay">In My City — Jour (Blocs colorés)</option>
+                <option value="cityNight">In My City — Nuit (Dystopique)</option>
+                <option value="ps2Retro">3DDamien — PS2 Rétro CRT</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label>Position des sous-titres cinétiques</label>
+              <select id="epCaptions">
+                <option value="top">En haut (style Claude / @johan.agentic)</option>
+                <option value="bottom">En bas (style classique)</option>
+              </select>
+            </div>
+            <div class="toggle-row">
+              <input type="checkbox" id="epMascot" checked />
+              <label for="epMascot" style="margin:0;color:var(--text);cursor:pointer;">Afficher la mascotte pixel animée (60 fps)</label>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin:18px 0 10px;">
+            <span class="section-title" style="margin:0;">Scènes (<span id="sceneCount">0</span>)</span>
+            <button class="btn btn-secondary" onclick="addScene()">+ Ajouter une scène</button>
+          </div>
+          <div id="scenesContainer"></div>
+        </div>
+
+        <!-- RIGHT: RENDER & PREVIEW -->
+        <div class="panel" style="position:sticky;top:92px;">
+          <p class="section-title">3. Génération 60 fps & Aperçu</p>
+          <button class="btn btn-primary" id="renderBtn" onclick="startRender()">🚀 Générer Voix + Vidéo 60 FPS</button>
+          <div class="progress-wrap"><div class="progress-bar" id="progBar"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:10px;">
+            <span id="stageLabel">Prêt à générer</span>
+            <span id="pctLabel">0 %</span>
+          </div>
+
+          <div id="previewBox" class="hidden" style="margin:14px 0;">
+            <video id="latestVideo" class="player" controls playsinline></video>
+          </div>
+
+          <p class="section-title" style="margin-top:14px;">Logs temps réel</p>
+          <div class="log-box" id="logBox">Sélectionne un style à gauche puis clique sur « Générer Voix + Vidéo 60 FPS ».</div>
+
+          <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+            <button class="btn btn-secondary" onclick="launchTool('remotion_studio')">🎛️ Remotion Studio Live</button>
+            <button class="btn btn-secondary" onclick="launchTool('documents')">📁 Ouvrir Documents</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: GALLERY -->
+    <section id="tab-gallery" class="hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+        <p class="section-title" style="margin:0;">Toutes tes vidéos générées (Documents\Creations-Antigravity\Videos)</p>
+        <button class="btn btn-secondary" onclick="loadStatus()">↻ Actualiser</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- TAB 3: TOOLS & VOICE -->
+    <section id="tab-tools" class="hidden">
+      <div class="tools-grid">
+        <div class="panel">
+          <p class="section-title">🎙️ Clonage Vocal Chatterbox (RTX 5060)</p>
+          <p style="font-size:13px;color:var(--muted);line-height:1.5;">
+            Statut de ta voix personnalisée : <strong id="voiceStatus" style="color:var(--text);">Vérification...</strong>
+          </p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px;">
+            <button class="btn btn-green" onclick="launchTool('voice_mic')">🎤 Enregistrer 10 s au micro Windows</button>
+            <label style="margin-top:8px;">Ou importer un fichier audio/vidéo (10 s propres, .mp3 / .wav / .mp4) :</label>
+            <input type="file" id="voiceFile" accept="audio/*,video/*" />
+            <button class="btn btn-secondary" onclick="uploadVoice()">⬆️ Cloner cette voix dans Chatterbox</button>
+            <audio id="voiceTestAudio" controls style="width:100%;margin-top:6px;" class="hidden"></audio>
+          </div>
+        </div>
+
+        <div class="panel">
+          <p class="section-title">🎥 Studios IA Locaux (Open Higgsfield + WanGP)</p>
+          <p style="font-size:13px;color:var(--muted);line-height:1.5;">
+            Lance les outils open source du Reel de @johan.agentic directement sur ta RTX 5060 (8 Go VRAM) pour générer des clips 3D PS2, Pixar ou Lip-Sync gratuits :
+          </p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px;">
+            <button class="btn btn-secondary" onclick="launchTool('open_higgsfield')">⚡ Lancer / Installer Open Higgsfield (v2.1.0)</button>
+            <button class="btn btn-secondary" onclick="launchTool('wangp')">🚀 Lancer WanGP Manager (Wan 2.2 / LTX-2.5 / Avatar)</button>
+            <button class="btn btn-secondary" onclick="launchTool('remotion_studio')">🎛️ Ouvrir Remotion Studio (Éditeur Timeline Live)</button>
+            <button class="btn btn-secondary" onclick="launchTool('documents')">📁 Ouvrir Documents\Creations-Antigravity</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <p class="section-title">📋 Prompts prêts à copier pour WanGP / Open Higgsfield</p>
+          <div id="promptsBox"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const SWATCHES = {
+      "claude-avatar": "linear-gradient(90deg, #F5F0E8, #D97757)",
+      "nate-assets": "linear-gradient(90deg, #071310, #10B981, #38BDF8)",
+      "in-my-city": "linear-gradient(90deg, #DCEFFF, #FFD166, #FF5A5F)",
+      "ps2-3ddamien": "linear-gradient(90deg, #0B0D14, #38BDF8, #F43F5E)",
+      "togi-3d": "linear-gradient(90deg, #131312, #E07D5B, #A855F7)",
+    };
+
+    let presets = [];
+    let activeStyleId = "claude-avatar";
+    let scenes = [];
+
+    function switchTab(id) {
+      document.querySelectorAll("main > section").forEach(s => s.classList.add("hidden"));
+      document.getElementById("tab-" + id).classList.remove("hidden");
+      document.querySelectorAll(".tab-btn").forEach((b, idx) => {
+        b.classList.toggle("active", (idx === 0 && id === "create") || (idx === 1 && id === "gallery") || (idx === 2 && id === "tools"));
+      });
+      if (id === "gallery" || id === "tools") loadStatus();
+    }
+
+    async function init() {
+      const res = await fetch("/api/presets");
+      const data = await res.json();
+      presets = data.presets;
+      renderStyles();
+      selectPreset(presets[0].styleId);
+      await loadStatus();
+      connectSSE();
+    }
+
+    function renderStyles() {
+      const grid = document.getElementById("stylesGrid");
+      grid.innerHTML = presets.map(p => `
+        <div class="style-card ${p.styleId === activeStyleId ? "selected" : ""}" onclick="selectPreset('${p.styleId}')">
+          <div class="style-swatch" style="background:${SWATCHES[p.styleId] || "#D97757"}"></div>
+          <div class="style-tag">${p.badge}</div>
+          <div class="style-name">${p.name}</div>
+          <div class="style-desc">${p.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    function selectPreset(styleId) {
+      activeStyleId = styleId;
+      const p = presets.find(x => x.styleId === styleId);
+      if (!p) return;
+      renderStyles();
+      const ep = JSON.parse(JSON.stringify(p.episode));
+      document.getElementById("epBrand").value = ep.brand;
+      document.getElementById("epId").value = ep.episodeId;
+      document.getElementById("epTheme").value = ep.themeId;
+      document.getElementById("epCaptions").value = ep.captionPosition || "top";
+      document.getElementById("epMascot").checked = ep.showMascot !== false;
+      scenes = ep.scenes;
+      renderScenes();
+    }
+
+    function renderScenes() {
+      document.getElementById("sceneCount").textContent = scenes.length;
+      const c = document.getElementById("scenesContainer");
+      c.innerHTML = scenes.map((sc, i) => `
+        <div class="scene-box">
+          <div class="scene-head">
+            <span class="scene-num">SCÈNE ${String(i + 1).padStart(2, "0")}</span>
+            <button class="btn btn-danger" onclick="removeScene(${i})">Supprimer</button>
+          </div>
+          <div class="row">
+            <div>
+              <label>Visuel 60 fps</label>
+              <select onchange="scenes[${i}].visual.type=this.value; renderScenes();">
+                ${[
+                  ["boarding_pass", "Carte VIP 3D métallique (Claude)"],
+                  ["counter", "Compteur géant animé"],
+                  ["flight_map", "Carte de trajets vectorielle"],
+                  ["bar_compare", "Graphique comparatif ×84"],
+                  ["notifications", "Pile de notifications UI"],
+                  ["verdict", "Verdict débat [1] vs [2]"],
+                  ["nate_glass_3d", "NateAssets 3D Glassmorphism + Courbe"],
+                  ["mini_city", "In My City — Ville 3D Blocs"],
+                  ["ps2_cutscene", "3DDamien — Cinématique PS2 CRT"],
+                  ["video_clip", "Togi / WanGP — Clip Vidéo (.mp4)"],
+                  ["photo_card", "Photo encadrée 3D"],
+                ].map(([v, lbl]) => `<option value="${v}" ${sc.visual.type === v ? "selected" : ""}>${lbl}</option>`).join("")}
+              </select>
+            </div>
+            <div>
+              <label>Humeur Mascotte</label>
+              <select onchange="scenes[${i}].mood=this.value">
+                ${["shocked", "happy", "celebrate", "thinking", "neutral", "talking"].map(m => `<option value="${m}" ${sc.mood === m ? "selected" : ""}>${m}</option>`).join("")}
+              </select>
+            </div>
+            <div>
+              <label>Titre court de la scène</label>
+              <input value="${(sc.headline || "").replace(/"/g, "&quot;")}" oninput="scenes[${i}].headline=this.value" />
+            </div>
+          </div>
+          ${(sc.visual.type === "video_clip" || sc.visual.type === "ps2_cutscene" || sc.visual.type === "photo_card") ? `
+            <div style="margin-bottom:10px;">
+              <label>Importer une image ou un clip .mp4 (WanGP / Open Higgsfield)</label>
+              <input type="file" accept="video/mp4,image/*" onchange="uploadSceneMedia(${i}, this)" />
+              <div style="font-size:11px;color:#34d399;margin-top:4px;">${sc.visual.props?.videoSrc || sc.visual.props?.src || sc.visual.props?.imageSrc || "Aucun fichier importé (rendu par défaut actif)"}</div>
+            </div>
+          ` : ""}
+          <div>
+            <label>Texte parlé (voix-off française)</label>
+            <textarea oninput="scenes[${i}].text=this.value">${sc.text || ""}</textarea>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function addScene() {
+      scenes.push({
+        id: "scene_" + String(scenes.length + 1).padStart(2, "0"),
+        mood: "talking",
+        headline: "Nouvelle scène",
+        visual: { type: activeStyleId === "nate-assets" ? "nate_glass_3d" : activeStyleId === "in-my-city" ? "mini_city" : activeStyleId === "ps2-3ddamien" ? "ps2_cutscene" : "counter", props: {} },
+        text: "Écris ici ta phrase percutante pour cette scène !",
+      });
+      renderScenes();
+    }
+
+    function removeScene(idx) {
+      if (scenes.length <= 1) return;
+      scenes.splice(idx, 1);
+      renderScenes();
+    }
+
+    async function uploadSceneMedia(idx, inputEl) {
+      const file = inputEl.files[0];
+      if (!file) return;
+      const res = await fetch("/api/upload-media?name=" + encodeURIComponent(file.name), { method: "POST", body: file });
+      const data = await res.json();
+      if (!data.ok) return alert("Erreur upload");
+      scenes[idx].visual.props = scenes[idx].visual.props || {};
+      if (file.type.startsWith("video/")) scenes[idx].visual.props.videoSrc = data.staticPath;
+      else if (scenes[idx].visual.type === "ps2_cutscene") scenes[idx].visual.props.imageSrc = data.staticPath;
+      else scenes[idx].visual.props.src = data.staticPath;
+      renderScenes();
+    }
+
+    async function startRender() {
+      const episode = {
+        episodeId: document.getElementById("epId").value.trim() || "video-custom",
+        brand: document.getElementById("epBrand").value.trim() || "STUDIO",
+        themeId: document.getElementById("epTheme").value,
+        captionPosition: document.getElementById("epCaptions").value,
+        showMascot: document.getElementById("epMascot").checked,
+        scenes: scenes.map((s, i) => ({ ...s, id: "scene_" + String(i + 1).padStart(2, "0") })),
+      };
+      const res = await fetch("/api/render", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(episode),
+      });
+      if (!res.ok) {
+        const d = await res.json();
+        alert(d.error || "Erreur lancement");
+      }
+    }
+
+    function connectSSE() {
+      const ev = new EventSource("/api/render/stream");
+      ev.onmessage = (e) => {
+        const j = JSON.parse(e.data);
+        document.getElementById("progBar").style.width = (j.progress || 0) + "%";
+        document.getElementById("pctLabel").textContent = (j.progress || 0) + " %";
+        const btn = document.getElementById("renderBtn");
+        btn.disabled = !!j.running;
+        btn.textContent = j.running ? "⏳ Génération en cours..." : "🚀 Générer Voix + Vidéo 60 FPS";
+        document.getElementById("stageLabel").textContent =
+          j.stage === "audio" ? "Voix Chatterbox (RTX 5060) + Whisper..." :
+          j.stage === "remotion" ? "Rendu Remotion 1080×1920 @ 60 FPS..." :
+          j.stage === "done" ? "✅ Vidéo terminée & copiée dans Documents !" :
+          j.stage === "error" ? "❌ Erreur : " + j.error : "Prêt à générer";
+        const lb = document.getElementById("logBox");
+        if (j.logs && j.logs.length) {
+          lb.textContent = j.logs.join("\n");
+          lb.scrollTop = lb.scrollHeight;
+        }
+        if (j.stage === "done" && j.outputVideo) {
+          const pb = document.getElementById("previewBox");
+          const vid = document.getElementById("latestVideo");
+          pb.classList.remove("hidden");
+          if (vid.dataset.src !== j.outputVideo) {
+            vid.dataset.src = j.outputVideo;
+            vid.src = j.outputVideo + "?t=" + Date.now();
+          }
+          loadStatus();
+        }
+      };
+    }
+
+    async function loadStatus() {
+      const res = await fetch("/api/status");
+      const st = await res.json();
+      document.getElementById("vidCount").textContent = st.videos.length;
+      document.getElementById("voiceStatus").textContent = st.hasVoiceRef
+        ? "✅ Voix clonée active (assets/voice_ref.wav)"
+        : "Voix Chatterbox par défaut (enregistre 10 s pour cloner ta voix)";
+
+      if (st.hasVoiceTest) {
+        const a = document.getElementById("voiceTestAudio");
+        a.classList.remove("hidden");
+        a.src = "/media/voice-test?t=" + Date.now();
+      }
+
+      const gg = document.getElementById("galleryGrid");
+      gg.innerHTML = st.videos.map(v => `
+        <div class="vid-card">
+          <video class="player" controls preload="metadata" src="${v.url}"></video>
+          <div style="font-weight:800;font-size:14px;word-break:break-all;">${v.name}</div>
+          <div style="font-size:12px;color:var(--muted);">${v.sizeMB} Mo</div>
+        </div>
+      `).join("");
+
+      document.getElementById("promptsBox").innerHTML = st.wangpPrompts.map(pr => `
+        <div class="prompt-card">
+          <strong style="color:var(--text);display:block;margin-bottom:4px;">${pr.style}</strong>
+          <div>${pr.prompt}</div>
+        </div>
+      `).join("");
+    }
+
+    async function uploadVoice() {
+      const inp = document.getElementById("voiceFile");
+      if (!inp.files[0]) return alert("Choisis d'abord un fichier audio ou vidéo.");
+      const f = inp.files[0];
+      document.getElementById("voiceStatus").textContent = "⏳ Nettoyage & clonage Chatterbox en cours...";
+      const res = await fetch("/api/upload-voice?name=" + encodeURIComponent(f.name), { method: "POST", body: f });
+      const d = await res.json();
+      if (d.ok) {
+        await loadStatus();
+        alert("Voix clonée avec succès ! Écoute l'extrait test juste en dessous.");
+      } else {
+        alert("Erreur : " + d.error);
+      }
+    }
+
+    async function launchTool(tool) {
+      await fetch("/api/launch", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ tool }) });
+    }
+
+    init();
+  </script>
+</body>
+</html>

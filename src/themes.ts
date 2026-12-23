@@ -1,0 +1,160 @@
+export interface ThemePalette {
+  id: string;
+  label: string;
+  bg: string;
+  bgSecondary: string;
+  dotColor: string;
+  cardBg: string;
+  cardBorder: string;
+  text: string;
+  textMuted: string;
+  accent: string;
+  accentSoft: string;
+  accentText: string;
+  secondaryAccent: string;
+  mascotBody: string;
+  mascotShade: string;
+  mascotHighlight: string;
+  shadow: string;
+  isGlass?: boolean;
+  isRetroCRT?: boolean;
+}
+
+export const THEMES: Record<string, ThemePalette> = {
+  claudeCream: {
+    id: "claudeCream",
+    label: "Claude Crème",
+    bg: "#F5F0E8",
+    bgSecondary: "#EDE5D8",
+    dotColor: "rgba(26, 24, 21, 0.08)",
+    cardBg: "#FFFDF9",
+    cardBorder: "#E3D9C8",
+    text: "#1A1815",
+    textMuted: "#6B6359",
+    accent: "#D97757",
+    accentSoft: "rgba(217, 119, 87, 0.16)",
+    accentText: "#FFFFFF",
+    secondaryAccent: "#2A7F62",
+    mascotBody: "#D97757",
+    mascotShade: "#B85B3E",
+    mascotHighlight: "#EC987B",
+    shadow: "rgba(26, 24, 21, 0.12)",
+  },
+  claudeDark: {
+    id: "claudeDark",
+    label: "Claude Dark",
+    bg: "#131312",
+    bgSecondary: "#1C1B19",
+    dotColor: "rgba(255, 250, 240, 0.06)",
+    cardBg: "#1F1E1C",
+    cardBorder: "#33302B",
+    text: "#FAF7F2",
+    textMuted: "#A69E93",
+    accent: "#E07D5B",
+    accentSoft: "rgba(224, 125, 91, 0.22)",
+    accentText: "#FFFFFF",
+    secondaryAccent: "#4ADE80",
+    mascotBody: "#E07D5B",
+    mascotShade: "#B8593A",
+    mascotHighlight: "#F5A386",
+    shadow: "rgba(0, 0, 0, 0.45)",
+  },
+  nateEmerald: {
+    id: "nateEmerald",
+    label: "NateAssets Émeraude 3D",
+    bg: "#071310",
+    bgSecondary: "#0C211B",
+    dotColor: "rgba(52, 211, 153, 0.12)",
+    cardBg: "rgba(14, 35, 29, 0.72)",
+    cardBorder: "rgba(52, 211, 153, 0.34)",
+    text: "#F0FDF9",
+    textMuted: "#94B8AC",
+    accent: "#10B981",
+    accentSoft: "rgba(16, 185, 129, 0.24)",
+    accentText: "#04120E",
+    secondaryAccent: "#38BDF8",
+    mascotBody: "#10B981",
+    mascotShade: "#059669",
+    mascotHighlight: "#6EE7B7",
+    shadow: "rgba(0, 0, 0, 0.65)",
+    isGlass: true,
+  },
+  nateMidnight: {
+    id: "nateMidnight",
+    label: "NateAssets Bleu Nuit 3D",
+    bg: "#070B16",
+    bgSecondary: "#0F172A",
+    dotColor: "rgba(99, 102, 241, 0.15)",
+    cardBg: "rgba(17, 25, 48, 0.74)",
+    cardBorder: "rgba(129, 140, 248, 0.36)",
+    text: "#F8FAFC",
+    textMuted: "#94A3B8",
+    accent: "#6366F1",
+    accentSoft: "rgba(99, 102, 241, 0.28)",
+    accentText: "#FFFFFF",
+    secondaryAccent: "#22D3EE",
+    mascotBody: "#818CF8",
+    mascotShade: "#4F46E5",
+    mascotHighlight: "#C7D2FE",
+    shadow: "rgba(0, 0, 0, 0.7)",
+    isGlass: true,
+  },
+  cityDay: {
+    id: "cityDay",
+    label: "In My City — Jour",
+    bg: "#DCEFFF",
+    bgSecondary: "#C5E2FF",
+    dotColor: "rgba(25, 55, 95, 0.07)",
+    cardBg: "#FFFFFF",
+    cardBorder: "#B9D7F5",
+    text: "#14213D",
+    textMuted: "#4E6080",
+    accent: "#FF5A5F",
+    accentSoft: "rgba(255, 90, 95, 0.16)",
+    accentText: "#FFFFFF",
+    secondaryAccent: "#06B68A",
+    mascotBody: "#FF784F",
+    mascotShade: "#D9542F",
+    mascotHighlight: "#FFA080",
+    shadow: "rgba(20, 33, 61, 0.14)",
+  },
+  cityNight: {
+    id: "cityNight",
+    label: "In My City — Nuit",
+    bg: "#0F1426",
+    bgSecondary: "#18203B",
+    dotColor: "rgba(180, 210, 255, 0.07)",
+    cardBg: "#1A223D",
+    cardBorder: "#2E3B66",
+    text: "#F4F7FF",
+    textMuted: "#9BA8CC",
+    accent: "#FFB703",
+    accentSoft: "rgba(255, 183, 3, 0.20)",
+    accentText: "#101426",
+    secondaryAccent: "#00E5FF",
+    mascotBody: "#FF8C42",
+    mascotShade: "#D66524",
+    mascotHighlight: "#FFB37C",
+    shadow: "rgba(0, 0, 0, 0.50)",
+  },
+  ps2Retro: {
+    id: "ps2Retro",
+    label: "3DDamien — PS2 CRT",
+    bg: "#0B0D14",
+    bgSecondary: "#151929",
+    dotColor: "rgba(56, 189, 248, 0.12)",
+    cardBg: "#141824",
+    cardBorder: "#38BDF8",
+    text: "#F1F5F9",
+    textMuted: "#94A3B8",
+    accent: "#38BDF8",
+    accentSoft: "rgba(56, 189, 248, 0.22)",
+    accentText: "#090D16",
+    secondaryAccent: "#F43F5E",
+    mascotBody: "#38BDF8",
+    mascotShade: "#0284C7",
+    mascotHighlight: "#BAE6FD",
+    shadow: "rgba(0, 0, 0, 0.72)",
+    isRetroCRT: true,
+  },
+};

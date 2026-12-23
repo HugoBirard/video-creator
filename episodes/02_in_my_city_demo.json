@@ -1,0 +1,35 @@
+{
+  "episodeId": "02-in-my-city-demo",
+  "brand": "DANS MA VILLE",
+  "themeId": "cityDay",
+  "captionPosition": "top",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "mood": "shocked",
+      "headline": "Règle n°1",
+      "visual": {
+        "type": "mini_city",
+        "props": {
+          "rule": "DANS MA VILLE, MENTIR TE FAIT RÉTRÉCIR DE 5 CM"
+        }
+      },
+      "text": "Dans ma ville, chaque fois que tu dis un mensonge, tu rétrécis instantanément de cinq centimètres !"
+    },
+    {
+      "id": "scene_02",
+      "mood": "thinking",
+      "headline": "Le problème",
+      "visual": {
+        "type": "verdict",
+        "props": {
+          "opt1": "VÉRITÉ 100%",
+          "desc1": "Tu gardes ta taille mais tu te fais des ennemis",
+          "opt2": "MENSONGES",
+          "desc2": "Tu finis par dormir dans une boîte à chaussures"
+        }
+      },
+      "text": "Et toi, combien de centimètres tu mesurerais aujourd'hui dans cette ville ? Dis-le honnêtement en commentaire !"
+    }
+  ]
+}
